@@ -30,31 +30,31 @@ Mình chưa gặp hậu quả gì quá nghiêm trọng. Chủ yếu là mất th
 
 Có, nhiều khi mình ghi lại với suy nghĩ là để đấy lát làm, nhưng sau đó lại bị cuốn vào việc khác rồi quên luôn. Cũng có lúc vô tình mở lại ghi chú thì mới nhớ ra mình vẫn còn việc chưa làm.
 
-### Câu 6. Bạn có lên kế hoạch cho ngày mai không, nếu có thì bạn thường lên kế hoạch vào lúc nào?
+### Câu 5. Bạn có lên kế hoạch cho ngày mai không, nếu có thì bạn thường lên kế hoạch vào lúc nào?
 
 **Người tham gia:**
 
 Có, nhưng không phải ngày nào mình cũng lên kế hoạch. Thường vào buổi tối, khi không còn việc gì nữa thì mình sẽ xem ngày mai có những việc gì cần làm. Hôm nào bận hoặc mệt quá thì mình cũng bỏ qua.
 
-### Câu 9. Bạn mở cho mình xem 3–5 ghi chú gần nhất có việc cần làm được không?
+### Câu 6. Bạn mở cho mình xem 3–5 ghi chú gần nhất có việc cần làm được không?
 
 **Người tham gia:**
 
 Mình thường ghi khá ngắn, kiểu như "Hoàn thiện báo cáo", "Check lại code", "Nộp bài lab", "Chuẩn bị nội dung họp". Lúc ghi thì mình vẫn nhớ ngữ cảnh nên không ghi chi tiết, nhưng để lâu mở lại đôi khi cũng không nhớ mình định làm gì cụ thể.
 
-### Câu 13. Trong những ghi chú vừa xem, cái nào có ngày giờ? Bạn viết thế nào: "mai", "thứ 6", "trước họp"?
+### Câu 7. Trong những ghi chú vừa xem, cái nào có ngày giờ? Bạn viết thế nào: "mai", "thứ 6", "trước họp"?
 
 **Người tham gia:**
 
 Mình hay ghi kiểu "tối nay", "mai", "thứ 6" hoặc "trước buổi họp", chứ ít khi ghi đầy đủ ngày giờ. Những việc chưa cần làm ngay thì mình thường chỉ ghi nội dung công việc, không ghi thời hạn.
 
-### Câu 17. Hiện bạn đang dùng gì để nhớ việc: lịch, báo thức, to-do app, giấy note? Cho mình xem được không?
+### Câu 8. Hiện bạn đang dùng gì để nhớ việc: lịch, báo thức, to-do app, giấy note? Cho mình xem được không?
 
 **Người tham gia:**
 
 Mình chủ yếu dùng ứng dụng ghi chú, báo thức và lịch trên điện thoại. Những việc quan trọng hoặc có thời gian cụ thể thì mình đặt lịch hoặc báo thức. Còn những việc nhỏ thì mình ghi chú lại hoặc tự nhớ là chính.
 
-### Câu 22. Lần gần nhất có người (đồng nghiệp, người nhà) nhắc việc giúp bạn mà nhắc sai hoặc thừa, bạn đã phản ứng thế nào?
+### Câu 9. Lần gần nhất có người (đồng nghiệp, người nhà) nhắc việc giúp bạn mà nhắc sai hoặc thừa, bạn đã phản ứng thế nào?
 
 **Người tham gia:**
 
