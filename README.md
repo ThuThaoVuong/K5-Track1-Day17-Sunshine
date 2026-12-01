@@ -208,13 +208,14 @@ Chúng tôi cần nói chuyện với người đã **ghi lại một việc c�
 | Nguyễn Ánh Dương (phỏng vấn P1, Minh) | "mọi người cứ ném việc vào đấy cho mình mình ok một cái gật cái nhưng mà mình không ghi lại. Thế thế là mình quên cái việc đấy thôi." | Có việc bị sót ngay từ bước ghi, trước cả bước tìm lại hay được nhắc. | Chưa rõ, nằm ngoài giả thuyết ban đầu. |
 
 ### 2. Đối chiếu với giả thuyết
+**Từ phỏng vấn của Thảo:**
 
 - **Hành vi nổi bật:** Người dùng ghi nhanh công việc nhưng ít xem lại, đôi khi quên việc đã ghi.
 - **Giả thuyết:** B (quên xem lại và cần được nhắc nhở) có dấu hiệu được ủng hộ hơn A (khó tìm lại ghi chú). Tuy nhiên, chưa đủ bằng chứng để kết luận.
 - **Điều bất ngờ:** Nhắc nhở quá nhiều có thể khiến người dùng bỏ qua thông báo.
 - **Ẩn số còn lại:** Tần suất người dùng quên việc, mức độ ảnh hưởng và số lần nhắc nhở phù hợp.
 
-**Bổ sung từ phỏng vấn P1 (Dương):**
+**Bổ sung từ phỏng vấn của Dương:**
 
 - **Lặp lại ở cả 2 người:** ghi việc nhưng ít xem lại, nên quên. P1 quên đến khi người khác hỏi "rất nhiều lần", ghi chú cũ chỉ mở "hôm nào chán chán quá". Cả hai đều tự đặt giờ hoặc báo thức cho việc quan trọng.
 - **Điều bất ngờ:** việc bị sót ngay từ bước ghi khi đang dồn việc; Minh tự trách mình chứ không trách công cụ: "Không, bởi vì do bản thân mình quên mà."
@@ -275,3 +276,6 @@ Chúng tôi cần nói chuyện với người đã **ghi lại một việc c�
 | Claude | Cả nhóm | Gợi ý actor và pain | Actor ban đầu khá chung ("người đi làm bận rộn") | Thu hẹp thành người nhận việc từ nhiều kênh và ghi vội bằng điện thoại; (bổ sung thêm nếu phỏng vấn cho thấy actor khác) |
 | Công cụ chuyển giọng nói thành văn bản | Nguyễn Ánh Dương | Tạo transcript từ file ghi âm phỏng vấn P1 | Nhận dạng sai nhiều từ ("appe", "Tod", "láp"), gộp lời hai người vào một dòng | Khi trích dẫn chỉ sửa lỗi nhận dạng rõ ràng, không sửa nội dung |
 | Claude Code | Nguyễn Ánh Dương | Soạn nháp phần của Dương (insight, reflection, bảng sửa guide) từ transcript và notes | Viết insight như thể đúng với mọi user, dù chỉ dựa trên 1 cuộc phỏng vấn | Ghi rõ bằng chứng từ P1 hay P2, kết luận "chưa đủ bằng chứng" |
+| ChatGPT | Vương Thu Thảo | Hỗ trợ tổng hợp câu trả lời phỏng vấn, phân loại insight, đối chiếu bằng chứng với giả thuyết và trình bày nội dung dưới dạng Markdown. | Có thể diễn giải insight hơi rộng hoặc đưa ra kết luận khi bằng chứng chưa đủ. | Tự đối chiếu với câu nói nguyên văn của người dùng, chỉ giữ lại insight có bằng chứng và ghi rõ những điểm cần kiểm tra thêm. |
+| Công cụ chuyển giọng nói thành văn bản (Speech-to-Text) | Vương Thu Thảo | Chuyển nội dung ghi âm phỏng vấn thành văn bản, giúp tiết kiệm thời gian ghi chép và dễ dàng trích dẫn câu nói nguyên văn của người dùng. | Có thể nhận diện sai một số từ, dấu câu hoặc nội dung khi người nói nói nhanh, ngập ngừng. | Nghe lại bản ghi âm, kiểm tra và chỉnh sửa nội dung chuyển đổi để đảm bảo câu trích dẫn chính xác với lời người dùng. |
+
