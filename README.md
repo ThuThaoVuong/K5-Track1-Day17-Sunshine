@@ -1,4 +1,4 @@
-# K5-Track1-Day17-Sunshine
+# K5-Track1-Day17-TenNhom
 
 Danh sách thành viên: xem [TEAM.md](TEAM.md).
 
@@ -187,39 +187,59 @@ Chúng tôi cần nói chuyện với người đã **ghi lại một việc c�
 - [ ] Interviewee đã qua recruitment check (kiểm tra khi ghép cặp).
 - [ ] Mỗi thành viên biết mình phỏng vấn ai.
 
-**Thay đổi sau phỏng vấn (điền ở Chặng 4):**
-
-| Chỗ sửa | Trước | Sau | Vì sao (dựa trên buổi phỏng vấn nào) |
-| --- | --- | --- | --- |
-| | | | |
-
 ---
 
-## 4. Practice Reflection (Chặng 4)
+## 4. Insight Summary (Chặng 4)
+
+### 1. Gom insight
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm |
+|---|---|---|---|
+| Người phỏng vấn mã 2A202603772 | “Mình thường ghi lại để lát làm, nhưng sau đó bị cuốn vào việc khác rồi quên mất.” | Người dùng có xu hướng quên những công việc đã ghi do không thường xuyên xem lại ghi chú. | Ủng hộ giả thuyết B. |
+
+### 2. Đối chiếu với giả thuyết
+
+- **Hành vi nổi bật:** Người dùng ghi nhanh công việc nhưng ít xem lại, đôi khi quên việc đã ghi.
+- **Giả thuyết:** B (quên xem lại và cần được nhắc nhở) có dấu hiệu được ủng hộ hơn A (khó tìm lại ghi chú). Tuy nhiên, chưa đủ bằng chứng để kết luận.
+- **Điều bất ngờ:** Nhắc nhở quá nhiều có thể khiến người dùng bỏ qua thông báo.
+- **Ẩn số còn lại:** Tần suất người dùng quên việc, mức độ ảnh hưởng và số lần nhắc nhở phù hợp.
+
+### 3. Insight Summary
+
+1. Người dùng thường ghi nhanh công việc nhưng dễ quên nếu không chủ động xem lại.  
+   **Bằng chứng:** “Mình thường ghi lại để lát làm, nhưng sau đó bị cuốn vào việc khác rồi quên mất.”
+
+   **Giả thuyết của nhóm:** Giả thuyết B có dấu hiệu phù hợp hơn qua phỏng vấn P01.
+
+   **Ẩn số còn lại:** Cần kiểm tra thêm tần suất quên việc và cách nhắc nhở phù hợp.
+
+
+## 5. Practice Reflection
 
 > Mỗi thành viên tự viết, dựa trên lượt mình làm interviewer.
 
 ### Họ tên — Mã học viên
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
    …
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu**
    …
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
    …
 
-### Họ tên — Mã học viên
+### Vương Thu Thảo — 2A202603966
 
-1. …
-2. …
-3. …
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** Vấn đề có thể không nằm ở việc tìm lại ghi chú mà ở việc người dùng quên xem lại những việc đã ghi.
+
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu** Câu hỏi về cách người dùng tìm lại ghi chú giúp mình hiểu hành vi thực tế. Tuy nhiên, mình chưa hỏi sâu về một lần gần nhất họ quên việc và hậu quả xảy ra.
+
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Mình sẽ hỏi cụ thể về lần gần nhất người dùng quên một công việc đã ghi, hậu quả và cách họ xử lý.
 
 ---
 
-## 5. AI Support Log
+## 6. AI Support Log
 
 | AI / công cụ | Ai dùng | AI đã giúp gì | Điểm sai hoặc hời hợt | Nhóm đã tự sửa thế nào |
 | --- | --- | --- | --- | --- |
-| Claude | (tên) | Soạn bản nháp Problem Hypothesis (Chặng 1) và Conversation Guide (Chặng 2) sau khi nhóm đã tự suy luận 15 phút | Bản interview guide đầu tiên AI đưa ra có phần **giới thiệu solution** và câu hỏi giả định tương lai ("sai bao nhiêu lần thì bạn tắt?"), vi phạm nguyên tắc không lộ solution | Bỏ toàn bộ phần giới thiệu ý tưởng; chỉ giữ câu hỏi về hành vi quá khứ |
-| Claude | (tên) | Gợi ý actor và pain | Actor ban đầu khá chung ("người đi làm bận rộn") | Thu hẹp thành người nhận việc từ nhiều kênh và ghi vội bằng điện thoại; (bổ sung thêm nếu phỏng vấn cho thấy actor khác) |
-| | | | | |
+| Claude | Cả nhóm | Soạn bản nháp Problem Hypothesis (Chặng 1) và Conversation Guide (Chặng 2) sau khi nhóm đã tự suy luận 15 phút | Bản interview guide đầu tiên AI đưa ra có phần **giới thiệu solution** và câu hỏi giả định tương lai ("sai bao nhiêu lần thì bạn tắt?"), vi phạm nguyên tắc không lộ solution | Bỏ toàn bộ phần giới thiệu ý tưởng; chỉ giữ câu hỏi về hành vi quá khứ |
+| Claude | Cả nhóm | Gợi ý actor và pain | Actor ban đầu khá chung ("người đi làm bận rộn") | Thu hẹp thành người nhận việc từ nhiều kênh và ghi vội bằng điện thoại; (bổ sung thêm nếu phỏng vấn cho thấy actor khác) |
